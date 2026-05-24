@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 1. The Medieval Four-Line Staff Lines (in soft charcoal ink) -->
+    <path
+        android:strokeWidth="1.6"
+        android:strokeColor="#402C2520"
+        android:strokeLineCap="round"
+        android:pathData="M24,39 L84,39 M24,49 L84,49 M24,59 L84,59 M24,69 L84,69" />
+
+    <!-- 2. The Traditional Crimson rubric Do-clef on Line 3 (y=49) -->
+    <path
+        android:fillColor="#B82E2E"
+        android:pathData="M28,45 h4.5 v8 h-4.5 z" />
+    <path
+        android:fillColor="#B82E2E"
+        android:pathData="M33.5,42 h2.2 v14 h-2.2 z" />
+
+    <!-- 3. Carbon Ink Punctum Square Note on Line 2 (y=59) -->
+    <path
+        android:fillColor="#2C2520"
+        android:pathData="M44,55.5 h7.5 v7.5 h-7.5 z" />
+
+    <!-- 4. Carbon Ink Virga Note with Descending Stem on Line 3 (y=49) -->
+    <path
+        android:fillColor="#2C2520"
+        android:pathData="M59,45.5 h7.5 v7.5 h-7.5 z" />
+    <path
+        android:strokeWidth="1.6"
+        android:strokeColor="#2C2520"
+        android:strokeLineCap="round"
+        android:pathData="M66.5,49 L66.5,61" />
+
+    <!-- 5. Golden Illuminated Diamond Note (Inclinatum) on Line 4 (y=39) -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M76,39 l4.5,-4.5 l4.5,4.5 l-4.5,4.5 z" />
+
+</vector>

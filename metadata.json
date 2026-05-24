@@ -1,0 +1,6 @@
+{
+  "name": "Cantus Gregoriano",
+  "description": "Un editor y reproductor interactivo de partituras de canto gregoriano con notación de neumas cuadrados y reproducción de audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
